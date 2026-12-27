@@ -1,0 +1,8 @@
+Build one entry for the make.fun bounty predicted-predictions-week-01:
+register a fresh predicted.gg agent with a logical display name and
+custom avatar, bind it by receipt in PREDICTED.json, and write a calm,
+diversified favourite-carry prediction-market bot sized for MPPM
+gamma=10 (small clips, exposure and cluster caps, tight spreads,
+resolving-in-window preference, tagged orders mf1.<commit8>.<n>),
+with a sandbox main.py that copies PREDICTED.json to /output.
+Push the public GitHub repo with make.fun badges; do not submit.
